@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}Услуги — ЭкоЗнерджи{% endblock %}
+{% block content %}
+<section class="page-section">
+    <div class="container">
+        <h1 class="page-title">Наши <span class="accent">услуги</span></h1>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>🔬 Пинч-анализ теплообменных сетей</h3>
+                <p>Комплексный анализ и оптимизация теплообменных систем промышленных предприятий.</p>
+                <span class="service-effect">Экономия 10–17%</span>
+            </div>
+            <div class="service-card">
+                <h3>⚡&nbsp;Многопериодная оптимизация</h3>
+                <p>Оптимизация пароэнергетической инфраструктуры с учетом сезонных и технологических колебаний.</p>
+                <span class="service-effect">Экономия до 35%</span>
+            </div>
+            <div class="service-card">
+                <h3>💻 Цифровые двойники</h3>
+                <p>Построение высокоточных цифровых моделей технологических установок.</p>
+                <span class="service-effect">Повышение эффективности на 30–40%</span>
+            </div>
+            <div class="service-card">
+                <h3>📈 Энергоаудит</h3>
+                <p>Комплексное обследование энергопотребления предприятия с выработкой рекомендаций.</p>
+                <span class="service-effect">Снижение затрат на 25–30%</span>
+            </div>
+        </div>
+        <div class="service-total">
+            <h3>Совокупный экономический эффект</h3>
+            <p class="big-number">10–17%</p>
+            <p class="big-number">до 35%</p>
+            <p class="small-note">за счет оптимальной организации пароутилитной системы</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

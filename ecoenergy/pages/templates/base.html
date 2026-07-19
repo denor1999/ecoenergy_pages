@@ -1,0 +1,64 @@
+{% load static %}
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}ЭкоЭнерджи{% endblock %}</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo-block">
+                <div class="logo-icon">Э</div>
+                <div class="logo-text">ЭкоЭ<span>нерджи</span></div>
+            </div>
+
+            <nav class="main-nav">
+                <a href="{% url 'pages:index' %}" class="nav-link">Главная</a>
+                <a href="{% url 'pages:about' %}" class="nav-link">О нас</a>
+                <a href="{% url 'pages:services' %}" class="nav-link">Услуги</a>
+                <a href="{% url 'pages:cases' %}" class="nav-link">Кейсы</a>
+                <a href="{% url 'pages:technology' %}" class="nav-link">Технологии</a>
+                <a href="{% url 'pages:contacts' %}" class="nav-link">Контакты</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h5>ЭкоЭнерджи</h5>
+                    <p>Цифровая среда пинч-анализа Energyline</p>
+                    <p>© 2026 Все права защищены</p>
+                </div>
+                <div class="footer-col">
+                    <h5>Контакты</h5>
+                    <a href="tel:+79120135233">+7 (912) 013-52-33</a>
+                    <a href="mailto:tolik.stepanov.2005@gmail.com">tolik.stepanov.2005@gmail.com</a>
+                </div>
+                <div class="footer-col">
+                    <h5>Юр. информация</h5>
+                    <p>ФГБОУ ВО «КНИТУ»</p>
+                    <p>Кафедра системотехники</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="{% static 'js/main.js' %}"></script>
+</body>
+</html>
