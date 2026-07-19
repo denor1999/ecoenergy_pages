@@ -80,6 +80,7 @@ body {
     display: flex;
     gap: 24px;
     flex-wrap: wrap;
+    justify-content: center;
 }
 
 .nav-link {
