@@ -4,3 +4,5 @@ ecoenergy.iml
 misc.xml
 modules.xml
 profiles_settings.xml
+db.sqlite3
+vcs.xml
