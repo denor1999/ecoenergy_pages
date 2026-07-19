@@ -1,1 +1,6 @@
 .venv
+.name
+ecoenergy.iml
+misc.xml
+modules.xml
+profiles_settings.xml
