@@ -32,32 +32,38 @@
         </div>
     </header>
 
-    <main>
-        {% block content %}
-        {% endblock %}
-    </main>
+    <div class="wrapper">
+        <div class="content">
+            <main>
+                {% block content %}
+                {% endblock %}
+            </main>
+        </div>
 
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <h5>ЭкоМысли</h5>
-                    <p>Цифровая среда пинч-анализа</p>
-                    <p>© 2026 Все права защищены</p>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h5>ЭкоМысли</h5>
+                        <p>Цифровая среда пинч-анализа</p>
+                        <p>© 2026 Все права защищены</p>
                 </div>
-                <div class="footer-col">
-                    <h5>Контакты</h5>
-                    <a href="tel:+79120135233">+7 (912) 013-52-33</a>
-                    <a href="mailto:tolik.stepanov.2005@gmail.com">tolik.stepanov.2005@gmail.com</a>
-                </div>
-                <div class="footer-col">
-                    <h5>Юр. информация</h5>
-                    <p>ФГБОУ ВО «КНИТУ»</p>
-                    <p>Кафедра системотехники</p>
+
+                    <div class="footer-col">
+                        <h5>Контакты</h5>
+                        <a href="tel:+79120135233">+7 (912) 013-52-33</a>
+                        <a href="mailto:tolik.stepanov.2005@gmail.com">tolik.stepanov.2005@gmail.com</a>
+                    </div>
+
+                    <div class="footer-col">
+                        <h5>Юр. информация</h5>
+                        <p>ФГБОУ ВО «КНИТУ»</p>
+                        <p>Кафедра системотехники</p>
+                    </div>
                 </div>
             </div>
-        </div>
-    </footer>
+        </footer>
+    </div>
 
     <script src="{% static 'js/main.js' %}"></script>
 </body>
