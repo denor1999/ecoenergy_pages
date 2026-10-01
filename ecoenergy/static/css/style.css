@@ -61,29 +61,28 @@ main {
 }
 
 .logo-block {
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 12px;
+    gap: 10px;
+    text-decoration: none;
+    color: inherit;
+    transition: opacity .2s ease;
 }
 
 .logo-icon {
-    width: 42px;
-    height: 42px;
-    background: var(--teal-bright);
-    border-radius: 10px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-weight: 800;
-    font-size: 18px;
-    color: var(--white);
+    display: block;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
     flex-shrink: 0;
 }
 
 .logo-text {
     font-weight: 700;
     font-size: 20px;
-    letter-spacing: -0.3px;
+    line-height: 1;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
 }
 
 .main-nav {

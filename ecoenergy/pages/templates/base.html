@@ -15,10 +15,18 @@
 
     <header class="header">
         <div class="container header-container">
-            <div class="logo-block">
-                <div class="logo-icon">Э</div>
-                <div class="logo-text">Эко<span>Мысли</span></div>
-            </div>
+            <a href="/" class="logo-block" aria-label="ЭкоМысли — на главную">
+                <img
+                    src="/static/images/logo.png"
+                    alt="ЭкоМысли"
+                    class="logo-icon"
+                    width="40"
+                    height="40"
+                    loading="eager"
+                    decoding="async"
+                >
+                <span class="logo-text">Эко<em>Мысли</em></span>
+            </a>
 
             <nav class="main-nav">
                 <a href="{% url 'pages:index' %}" class="nav-link">Главная</a>
