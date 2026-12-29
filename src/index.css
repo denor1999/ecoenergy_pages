@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 
-html, body {
+html, body, #root {
     height: 100%;
     margin: 0;
     padding: 0;
@@ -16,9 +16,19 @@ body {
     color: #1A2A33;
     line-height: 1.5;
     -webkit-font-smoothing: antialiased;
+}
+
+#root {
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    flex: 1 0 auto;
+    min-height: 0;
 }
 
 main {
@@ -100,7 +110,8 @@ main {
     transition: color 0.2s;
 }
 
-.nav-link:hover {
+.nav-link:hover,
+.nav-link.active {
     color: var(--teal-bright);
 }
 
