@@ -148,6 +148,26 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <section className="grant-section">
+        <div className="container">
+          <p className="grant-text">
+            Проект реализован при поддержке Фонда содействия инновациям в рамках программы
+            «Студенческий стартап» мероприятия «Платформа университетского технологического
+            предпринимательства» федерального проекта «Технологии»
+          </p>
+          <div className="grant-logos">
+            <img
+              src="/images/logo-platform.png"
+              alt="Платформа университетского технологического предпринимательства"
+            />
+            <img
+              src="/images/logo-fasie.png?v=5"
+              alt="Фонд содействия инновациям"
+            />
+          </div>
+        </div>
+      </section>
     </>
   )
 }
